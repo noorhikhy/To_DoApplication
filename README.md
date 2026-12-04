@@ -35,7 +35,7 @@ Handles API request and fetches tasks from the API
 ### ui.js
 Creates and Updates HTML elements and displays tasks on the page.
 
-## Featurs
+## Features
 -Laod tasks from API 
 -Add new tasks
 -Validate empty task input
